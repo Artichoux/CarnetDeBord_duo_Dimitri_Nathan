@@ -2,7 +2,7 @@
 
 Projet: Mon carnet git
 
-Une journée ordinaire, avec un prof extraordinaire...
+Phrase commune : une journée pas si ordinaire, avec un prof extraordinaire...
 (et accro à wow)
 
 Projet dans le cadre d'une évaluation GIT.
