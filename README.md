@@ -2,7 +2,7 @@
 
 Projet: Mon carnet git
 
-Phrase commune : une journée pas si ordinaire, avec un prof extraordinaire...
+Phrase commune : nouvelle phrase eval duo
 (et accro à wow)
 
 Projet dans le cadre d'une évaluation GIT.
