@@ -2,7 +2,5 @@
 
 Projet: Mon carnet git
 
-Phrase commune : une journée pas si ordinaire, avec un prof extraordinaire...
-(et accro à wow)
-
+Z
 Projet dans le cadre d'une évaluation GIT.
